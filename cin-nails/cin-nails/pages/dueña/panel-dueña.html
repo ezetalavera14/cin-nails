@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Administración | Turnos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:#F8F9FB; font-family: 'Poppins', sans-serif; }
+    .sidebar { background:#8C4A5F; min-height:100vh; color:#fff; padding:20px; }
+    .sidebar h4 { font-weight:600; margin-bottom:30px; }
+    .sidebar a { display:block; color:#fff; text-decoration:none; padding:10px 0; opacity:.9; }
+    .sidebar a:hover { opacity:1; text-decoration:underline; }
+    .card { border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,.05); }
+    .badge-servicio { background:#F6C1CC; color:#6B4E57; }
+  </style>
+</head>
+<body>
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- SIDEBAR -->
+    <div class="col-md-2 sidebar">
+      <h4>Panel Dueña</h4>
+      <a href="#">📅 Turnos</a>
+      <a href="#">👩‍💼 Clientas</a>
+      <a href="#">💅 Servicios</a>
+      <a href="#">📸 Publicaciones</a>
+      <a href="#">🔗 Redes</a>
+      <a href="#">⚙️ Configuración</a>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="col-md-10 p-4">
+      <h3 class="mb-4">Agenda de Hoy</h3>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h6>09:00 - María López</h6>
+            <span class="badge badge-servicio">Manicuría</span>
+            <p class="mt-2 mb-1">Profesional: Cintia</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-sm btn-success">Confirmado</button>
+              <button class="btn btn-sm btn-outline-danger">Cancelar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h6>11:30 - Sofía Pérez</h6>
+            <span class="badge badge-servicio">Lashista</span>
+            <p class="mt-2 mb-1">Profesional: Flor</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-sm btn-warning">Pendiente</button>
+              <button class="btn btn-sm btn-outline-danger">Cancelar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h6>15:30 - Ana Torres</h6>
+            <span class="badge badge-servicio">Masajes</span>
+            <p class="mt-2 mb-1">Profesional: Laura</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-sm btn-success">Confirmado</button>
+              <button class="btn btn-sm btn-outline-danger">Cancelar</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
